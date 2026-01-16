@@ -11,7 +11,7 @@ class Vocabulary():
         
 
     def load_vocabulary(self):  
-        with open("verdict.txt","r",encoding="utf-8") as f:
+        with open("tolstoy.txt","r",encoding="utf-8") as f:
             raw_text=f.read()
 
         print(f"total word_count= {len(raw_text)}")

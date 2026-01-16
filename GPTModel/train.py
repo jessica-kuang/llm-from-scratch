@@ -72,7 +72,7 @@ def main():
     
 
 
-    with open("verdict.txt","r",encoding="utf-8") as f:
+    with open("tolstoy.txt","r",encoding="utf-8") as f:
         txt=f.read()
 
 
